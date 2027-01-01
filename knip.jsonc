@@ -1,7 +1,7 @@
 {
   "$schema": "https://unpkg.com/knip@6/schema.json",
   // ai2_arc/do.ts is the single source file and the entry point: it self-invokes main() and is
-  // the target of the "test" script (npx ts-node ai2_arc/do.ts). It is listed explicitly as the
+  // the target of the "test" script (npx tsx ai2_arc/do.ts). It is listed explicitly as the
   // entry so the analyzed root does not depend on knip's script-parsing heuristics; knip also
   // auto-detects it from the test script, so it emits a harmless "redundant entry" config hint.
   // (package.json "main": index.js is a non-existent stub, unrelated to this scan.)
