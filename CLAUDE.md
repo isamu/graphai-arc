@@ -10,7 +10,7 @@ GraphAI-based AI2 ARC challenge solver. Uses GraphAI agents to solve ARC (Abstra
 
 ```bash
 yarn format     # Format with Prettier
-yarn test       # Run ARC solver (npx ts-node)
+yarn test       # Run ARC solver (npx tsx)
 ```
 
 ## Architecture
